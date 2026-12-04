@@ -3,37 +3,37 @@
   "symbol": "159993",
   "exchange": "SZ",
   "name": "鹏华国证证券龙头交易型开放式指数证券投资基金",
-  "target_date": "2026-12-03",
-  "generated_at": "2026-12-03T16:30:12.484267+08:00",
+  "target_date": "2026-12-04",
+  "generated_at": "2026-12-04T16:30:11.363835+08:00",
   "sources": [
     {
       "name": "eastmoney",
       "status": "error",
-      "error": "eastmoney: request failed: HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/stock/kline/get?secid=0.159993&klt=101&fqt=0&lmt=90&end=20500101&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+      "error": "eastmoney: request failed: HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/stock/kline/get?secid=0.159993&klt=101&fqt=0&lmt=90&end=20500101&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
     },
     {
       "name": "tencent",
       "status": "ok",
-      "market_date": "2026-12-03",
-      "close": 1.064
+      "market_date": "2026-12-04",
+      "close": 1.05
     }
   ],
-  "market_date": "2026-12-03",
+  "market_date": "2026-12-04",
   "status": "ok",
   "verification": "fallback_only",
   "selected_source": "tencent",
   "quote": {
-    "date": "2026-12-03",
-    "open": 1.064,
-    "close": 1.064,
-    "high": 1.067,
-    "low": 1.062,
-    "previous_close": 1.067,
-    "change": -0.003,
-    "change_pct": -0.28,
-    "volume": 683894,
+    "date": "2026-12-04",
+    "open": 1.066,
+    "close": 1.05,
+    "high": 1.068,
+    "low": 1.046,
+    "previous_close": 1.064,
+    "change": -0.014,
+    "change_pct": -1.32,
+    "volume": 525804,
     "volume_unit": "lot",
-    "amount": 72748675,
+    "amount": 55450133,
     "amount_currency": "CNY"
   },
   "history_status": "complete"
