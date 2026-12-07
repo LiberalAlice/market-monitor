@@ -3,37 +3,38 @@
   "symbol": "159993",
   "exchange": "SZ",
   "name": "鹏华国证证券龙头交易型开放式指数证券投资基金",
-  "target_date": "2026-12-04",
-  "generated_at": "2026-12-04T16:30:11.363835+08:00",
+  "target_date": "2026-12-07",
+  "generated_at": "2026-12-07T16:30:11.608631+08:00",
   "sources": [
     {
       "name": "eastmoney",
-      "status": "error",
-      "error": "eastmoney: request failed: HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/stock/kline/get?secid=0.159993&klt=101&fqt=0&lmt=90&end=20500101&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+      "status": "ok",
+      "market_date": "2026-12-07",
+      "close": 1.05
     },
     {
       "name": "tencent",
       "status": "ok",
-      "market_date": "2026-12-04",
+      "market_date": "2026-12-07",
       "close": 1.05
     }
   ],
-  "market_date": "2026-12-04",
+  "market_date": "2026-12-07",
   "status": "ok",
-  "verification": "fallback_only",
-  "selected_source": "tencent",
+  "verification": "cross_checked",
+  "selected_source": "eastmoney",
   "quote": {
-    "date": "2026-12-04",
-    "open": 1.066,
+    "date": "2026-12-07",
+    "open": 1.045,
     "close": 1.05,
-    "high": 1.068,
-    "low": 1.046,
-    "previous_close": 1.064,
-    "change": -0.014,
-    "change_pct": -1.32,
-    "volume": 525804,
+    "high": 1.052,
+    "low": 1.041,
+    "previous_close": 1.05,
+    "change": 0,
+    "change_pct": 0,
+    "volume": 379296,
     "volume_unit": "lot",
-    "amount": 55450133,
+    "amount": 39687237.12,
     "amount_currency": "CNY"
   },
   "history_status": "complete"
