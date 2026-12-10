@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T17:00:12.562705+08:00",
-  "market_date": "2026-12-08",
-  "status": "ok",
+  "generated_at": "2026-12-10T16:30:12.886296+08:00",
+  "market_date": null,
+  "status": "incomplete",
   "scope": "Shanghai A shares + Shenzhen A shares",
   "includes_bse": false,
   "unit": "CNY",
@@ -10,7 +10,7 @@
     {
       "name": "Shanghai Stock Exchange daily stock overview",
       "url": "https://www.sse.com.cn/market/stockdata/overview/day/",
-      "status": "ok",
+      "status": "error",
       "fields": [
         "PRODUCT_CODE=01.TRADE_AMT",
         "PRODUCT_CODE=03.TRADE_AMT"
@@ -21,7 +21,7 @@
     {
       "name": "Shenzhen Stock Exchange security category statistics",
       "url": "https://www.szse.cn/market/overview/",
-      "status": "ok",
+      "status": "error",
       "fields": [
         "主板A股.cjje",
         "创业板A股.cjje"
@@ -38,40 +38,30 @@
   ],
   "coverage": {
     "expected_trading_days": 30,
-    "available_trading_days": 30,
-    "recent_20_complete": true
+    "available_trading_days": 29,
+    "recent_20_complete": false
   },
-  "missing_dates": [],
+  "missing_dates": [
+    "2026-12-10"
+  ],
   "summary": {
-    "current_amount": 1559350000000,
-    "previous_amount": 1575688000000,
-    "avg_5d": 1722100800000,
-    "avg_10d": 1754390600000,
-    "avg_20d": 1653582950000,
-    "avg_5d_vs_20d_pct": 4.14,
-    "avg_10d_below_1_8t": true,
-    "current_above_2_5t": false
+    "current_amount": null,
+    "previous_amount": 1423553000000,
+    "avg_5d": null,
+    "avg_10d": null,
+    "avg_20d": null,
+    "avg_5d_vs_20d_pct": null,
+    "avg_10d_below_1_8t": null,
+    "current_above_2_5t": null
   },
   "summary_trillion_cny": {
-    "current_amount": 1.5594,
-    "previous_amount": 1.5757,
-    "avg_5d": 1.7221,
-    "avg_10d": 1.7544,
-    "avg_20d": 1.6536
+    "current_amount": null,
+    "previous_amount": 1.4236,
+    "avg_5d": null,
+    "avg_10d": null,
+    "avg_20d": null
   },
   "history": [
-    {
-      "date": "2026-10-28",
-      "shanghai_amount": 751629000000,
-      "shenzhen_amount": 878559000000,
-      "total_amount": 1630188000000
-    },
-    {
-      "date": "2026-10-29",
-      "shanghai_amount": 716079000000,
-      "shenzhen_amount": 841614000000,
-      "total_amount": 1557693000000
-    },
     {
       "date": "2026-10-30",
       "shanghai_amount": 765534000000,
@@ -239,7 +229,18 @@
       "shanghai_amount": 743720000000,
       "shenzhen_amount": 815630000000,
       "total_amount": 1559350000000
+    },
+    {
+      "date": "2026-12-09",
+      "shanghai_amount": 686449000000,
+      "shenzhen_amount": 737104000000,
+      "total_amount": 1423553000000
     }
   ],
-  "source_errors": []
+  "source_errors": [
+    {
+      "date": "2026-12-10",
+      "error": "Shanghai: SSE response is missing product codes: 01, 02, 03, 17"
+    }
+  ]
 }
