@@ -3,25 +3,11 @@
   "symbol": "159993",
   "exchange": "SZ",
   "name": "鹏华国证证券龙头交易型开放式指数证券投资基金",
-  "generated_at": "2026-12-15T17:00:10.851094+08:00",
+  "generated_at": "2026-12-16T16:30:11.662648+08:00",
   "source": "eastmoney",
   "volume_unit": "lot",
   "amount_currency": "CNY",
   "items": [
-    {
-      "date": "2026-08-04",
-      "open": 1.189,
-      "close": 1.189,
-      "high": 1.197,
-      "low": 1.184,
-      "previous_close": 1.19,
-      "change": -0.001,
-      "change_pct": -0.08,
-      "volume": 478862,
-      "volume_unit": "lot",
-      "amount": 56911909.857,
-      "amount_currency": "CNY"
-    },
     {
       "date": "2026-08-05",
       "open": 1.189,
@@ -1266,6 +1252,20 @@
       "volume": 284572,
       "volume_unit": "lot",
       "amount": 29842343.9,
+      "amount_currency": "CNY"
+    },
+    {
+      "date": "2026-12-16",
+      "open": 1.046,
+      "close": 1.045,
+      "high": 1.049,
+      "low": 1.041,
+      "previous_close": 1.05,
+      "change": -0.005,
+      "change_pct": -0.48,
+      "volume": 244983,
+      "volume_unit": "lot",
+      "amount": 25593744.8,
       "amount_currency": "CNY"
     }
   ]
