@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T16:30:14.593125+08:00",
-  "market_date": "2026-12-18",
+  "generated_at": "2026-12-21T16:30:11.649183+08:00",
+  "market_date": "2026-12-21",
   "status": "ok",
   "scope": "Shanghai A shares + Shenzhen A shares",
   "includes_bse": false,
@@ -43,29 +43,23 @@
   },
   "missing_dates": [],
   "summary": {
-    "current_amount": 1348005000000,
-    "previous_amount": 1352805000000,
-    "avg_5d": 1389685200000,
-    "avg_10d": 1490035600000,
-    "avg_20d": 1626109300000,
-    "avg_5d_vs_20d_pct": -14.54,
+    "current_amount": 1361345000000,
+    "previous_amount": 1348005000000,
+    "avg_5d": 1363746800000,
+    "avg_10d": 1468601300000,
+    "avg_20d": 1616443400000,
+    "avg_5d_vs_20d_pct": -15.63,
     "avg_10d_below_1_8t": true,
     "current_above_2_5t": false
   },
   "summary_trillion_cny": {
-    "current_amount": 1.348,
-    "previous_amount": 1.3528,
-    "avg_5d": 1.3897,
-    "avg_10d": 1.49,
-    "avg_20d": 1.6261
+    "current_amount": 1.3613,
+    "previous_amount": 1.348,
+    "avg_5d": 1.3637,
+    "avg_10d": 1.4686,
+    "avg_20d": 1.6164
   },
   "history": [
-    {
-      "date": "2026-11-09",
-      "shanghai_amount": 683171000000,
-      "shenzhen_amount": 800876000000,
-      "total_amount": 1484047000000
-    },
     {
       "date": "2026-11-10",
       "shanghai_amount": 674484000000,
@@ -239,6 +233,12 @@
       "shanghai_amount": 620989000000,
       "shenzhen_amount": 727016000000,
       "total_amount": 1348005000000
+    },
+    {
+      "date": "2026-12-21",
+      "shanghai_amount": 617025000000,
+      "shenzhen_amount": 744320000000,
+      "total_amount": 1361345000000
     }
   ],
   "source_errors": []
