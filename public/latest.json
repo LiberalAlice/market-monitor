@@ -3,38 +3,38 @@
   "symbol": "159993",
   "exchange": "SZ",
   "name": "鹏华国证证券龙头交易型开放式指数证券投资基金",
-  "target_date": "2026-12-21",
-  "generated_at": "2026-12-21T16:30:09.884579+08:00",
+  "target_date": "2026-12-22",
+  "generated_at": "2026-12-22T16:30:13.013151+08:00",
   "sources": [
     {
       "name": "eastmoney",
       "status": "ok",
-      "market_date": "2026-12-21",
-      "close": 1.048
+      "market_date": "2026-12-22",
+      "close": 1.043
     },
     {
       "name": "tencent",
       "status": "ok",
-      "market_date": "2026-12-21",
-      "close": 1.048
+      "market_date": "2026-12-22",
+      "close": 1.043
     }
   ],
-  "market_date": "2026-12-21",
+  "market_date": "2026-12-22",
   "status": "ok",
   "verification": "cross_checked",
   "selected_source": "eastmoney",
   "quote": {
-    "date": "2026-12-21",
-    "open": 1.042,
-    "close": 1.048,
-    "high": 1.051,
-    "low": 1.039,
-    "previous_close": 1.042,
-    "change": 0.006,
-    "change_pct": 0.58,
-    "volume": 242562,
+    "date": "2026-12-22",
+    "open": 1.046,
+    "close": 1.043,
+    "high": 1.048,
+    "low": 1.041,
+    "previous_close": 1.048,
+    "change": -0.005,
+    "change_pct": -0.48,
+    "volume": 182116,
     "volume_unit": "lot",
-    "amount": 25386860,
+    "amount": 19015971.989,
     "amount_currency": "CNY"
   },
   "history_status": "complete"
