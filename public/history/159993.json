@@ -3,25 +3,11 @@
   "symbol": "159993",
   "exchange": "SZ",
   "name": "鹏华国证证券龙头交易型开放式指数证券投资基金",
-  "generated_at": "2026-12-24T17:00:08.007799+08:00",
+  "generated_at": "2026-12-25T16:30:11.848565+08:00",
   "source": "eastmoney",
   "volume_unit": "lot",
   "amount_currency": "CNY",
   "items": [
-    {
-      "date": "2026-08-13",
-      "open": 1.181,
-      "close": 1.188,
-      "high": 1.203,
-      "low": 1.181,
-      "previous_close": 1.182,
-      "change": 0.006,
-      "change_pct": 0.51,
-      "volume": 1424542,
-      "volume_unit": "lot",
-      "amount": 170093857.645,
-      "amount_currency": "CNY"
-    },
     {
       "date": "2026-08-14",
       "open": 1.188,
@@ -31,9 +17,9 @@
       "previous_close": 1.188,
       "change": -0.013,
       "change_pct": -1.09,
-      "volume": 928753,
+      "volume": 929017,
       "volume_unit": "lot",
-      "amount": 109620062.223,
+      "amount": 109651082,
       "amount_currency": "CNY"
     },
     {
@@ -45,9 +31,9 @@
       "previous_close": 1.175,
       "change": 0.006,
       "change_pct": 0.51,
-      "volume": 759037,
+      "volume": 760444,
       "volume_unit": "lot",
-      "amount": 89161575.3,
+      "amount": 89327742,
       "amount_currency": "CNY"
     },
     {
@@ -59,9 +45,9 @@
       "previous_close": 1.181,
       "change": -0.014,
       "change_pct": -1.19,
-      "volume": 725641,
+      "volume": 726131,
       "volume_unit": "lot",
-      "amount": 84714557.6,
+      "amount": 84771740,
       "amount_currency": "CNY"
     },
     {
@@ -73,9 +59,9 @@
       "previous_close": 1.167,
       "change": -0.018,
       "change_pct": -1.54,
-      "volume": 730463,
+      "volume": 730699,
       "volume_unit": "lot",
-      "amount": 84385137.2,
+      "amount": 84412253,
       "amount_currency": "CNY"
     },
     {
@@ -87,9 +73,9 @@
       "previous_close": 1.149,
       "change": -0.001,
       "change_pct": -0.09,
-      "volume": 558129,
+      "volume": 558324,
       "volume_unit": "lot",
-      "amount": 63991304.266,
+      "amount": 64013690,
       "amount_currency": "CNY"
     },
     {
@@ -101,9 +87,9 @@
       "previous_close": 1.148,
       "change": 0.003,
       "change_pct": 0.26,
-      "volume": 469007,
+      "volume": 469137,
       "volume_unit": "lot",
-      "amount": 53838397.291,
+      "amount": 53853360,
       "amount_currency": "CNY"
     },
     {
@@ -115,9 +101,9 @@
       "previous_close": 1.151,
       "change": 0.003,
       "change_pct": 0.26,
-      "volume": 603367,
+      "volume": 603738,
       "volume_unit": "lot",
-      "amount": 69672246.7,
+      "amount": 69715060,
       "amount_currency": "CNY"
     },
     {
@@ -129,9 +115,9 @@
       "previous_close": 1.154,
       "change": -0.002,
       "change_pct": -0.17,
-      "volume": 399664,
+      "volume": 399814,
       "volume_unit": "lot",
-      "amount": 45944052.645,
+      "amount": 45961332,
       "amount_currency": "CNY"
     },
     {
@@ -143,9 +129,9 @@
       "previous_close": 1.152,
       "change": 0.03,
       "change_pct": 2.6,
-      "volume": 1326517,
+      "volume": 1327038,
       "volume_unit": "lot",
-      "amount": 155893581.092,
+      "amount": 155955163,
       "amount_currency": "CNY"
     },
     {
@@ -159,7 +145,7 @@
       "change_pct": 0.85,
       "volume": 851212,
       "volume_unit": "lot",
-      "amount": 100772515.651,
+      "amount": 100772515,
       "amount_currency": "CNY"
     },
     {
@@ -171,9 +157,9 @@
       "previous_close": 1.192,
       "change": -0.002,
       "change_pct": -0.17,
-      "volume": 683283,
+      "volume": 683476,
       "volume_unit": "lot",
-      "amount": 81343658.9,
+      "amount": 81366625,
       "amount_currency": "CNY"
     },
     {
@@ -185,9 +171,9 @@
       "previous_close": 1.19,
       "change": 0.002,
       "change_pct": 0.17,
-      "volume": 778797,
+      "volume": 778897,
       "volume_unit": "lot",
-      "amount": 92193870.444,
+      "amount": 92205790,
       "amount_currency": "CNY"
     },
     {
@@ -199,9 +185,9 @@
       "previous_close": 1.192,
       "change": 0.006,
       "change_pct": 0.5,
-      "volume": 648678,
+      "volume": 648825,
       "volume_unit": "lot",
-      "amount": 77663512.656,
+      "amount": 77681123,
       "amount_currency": "CNY"
     },
     {
@@ -213,9 +199,9 @@
       "previous_close": 1.198,
       "change": -0.025,
       "change_pct": -2.09,
-      "volume": 685022,
+      "volume": 685137,
       "volume_unit": "lot",
-      "amount": 80757732.8,
+      "amount": 80771222,
       "amount_currency": "CNY"
     },
     {
@@ -227,9 +213,9 @@
       "previous_close": 1.173,
       "change": 0.014,
       "change_pct": 1.19,
-      "volume": 582808,
+      "volume": 582838,
       "volume_unit": "lot",
-      "amount": 69311161.514,
+      "amount": 69314722,
       "amount_currency": "CNY"
     },
     {
@@ -241,9 +227,9 @@
       "previous_close": 1.187,
       "change": 0.005,
       "change_pct": 0.42,
-      "volume": 741572,
+      "volume": 741672,
       "volume_unit": "lot",
-      "amount": 88909066.7,
+      "amount": 88920986,
       "amount_currency": "CNY"
     },
     {
@@ -255,9 +241,9 @@
       "previous_close": 1.192,
       "change": -0.013,
       "change_pct": -1.09,
-      "volume": 584385,
+      "volume": 584435,
       "volume_unit": "lot",
-      "amount": 69081653.9,
+      "amount": 69087548,
       "amount_currency": "CNY"
     },
     {
@@ -269,9 +255,9 @@
       "previous_close": 1.179,
       "change": -0.007,
       "change_pct": -0.59,
-      "volume": 428351,
+      "volume": 428425,
       "volume_unit": "lot",
-      "amount": 50347668.8,
+      "amount": 50356341,
       "amount_currency": "CNY"
     },
     {
@@ -283,9 +269,9 @@
       "previous_close": 1.172,
       "change": 0.001,
       "change_pct": 0.09,
-      "volume": 341556,
+      "volume": 341691,
       "volume_unit": "lot",
-      "amount": 39933301.7,
+      "amount": 39949137,
       "amount_currency": "CNY"
     },
     {
@@ -297,9 +283,9 @@
       "previous_close": 1.173,
       "change": 0.005,
       "change_pct": 0.43,
-      "volume": 501617,
+      "volume": 501710,
       "volume_unit": "lot",
-      "amount": 59028007.1,
+      "amount": 59038962,
       "amount_currency": "CNY"
     },
     {
@@ -311,9 +297,9 @@
       "previous_close": 1.178,
       "change": -0.034,
       "change_pct": -2.89,
-      "volume": 733532,
+      "volume": 734057,
       "volume_unit": "lot",
-      "amount": 84136422.4,
+      "amount": 84196482,
       "amount_currency": "CNY"
     },
     {
@@ -325,9 +311,9 @@
       "previous_close": 1.144,
       "change": -0.006,
       "change_pct": -0.52,
-      "volume": 338850,
+      "volume": 338950,
       "volume_unit": "lot",
-      "amount": 38555222.6,
+      "amount": 38566602,
       "amount_currency": "CNY"
     },
     {
@@ -339,9 +325,9 @@
       "previous_close": 1.138,
       "change": -0.008,
       "change_pct": -0.7,
-      "volume": 335998,
+      "volume": 336390,
       "volume_unit": "lot",
-      "amount": 38106986.8,
+      "amount": 38151282,
       "amount_currency": "CNY"
     },
     {
@@ -355,7 +341,7 @@
       "change_pct": 0.62,
       "volume": 448988,
       "volume_unit": "lot",
-      "amount": 50800785.4,
+      "amount": 50800785,
       "amount_currency": "CNY"
     },
     {
@@ -367,9 +353,9 @@
       "previous_close": 1.137,
       "change": -0.013,
       "change_pct": -1.14,
-      "volume": 338580,
+      "volume": 338636,
       "volume_unit": "lot",
-      "amount": 38160259.8,
+      "amount": 38166554,
       "amount_currency": "CNY"
     },
     {
@@ -381,9 +367,9 @@
       "previous_close": 1.124,
       "change": 0.017,
       "change_pct": 1.51,
-      "volume": 429673,
+      "volume": 430112,
       "volume_unit": "lot",
-      "amount": 48835758.536,
+      "amount": 48885848,
       "amount_currency": "CNY"
     },
     {
@@ -395,9 +381,9 @@
       "previous_close": 1.141,
       "change": 0.012,
       "change_pct": 1.05,
-      "volume": 553465,
+      "volume": 553571,
       "volume_unit": "lot",
-      "amount": 63382597.1,
+      "amount": 63394818,
       "amount_currency": "CNY"
     },
     {
@@ -409,9 +395,9 @@
       "previous_close": 1.153,
       "change": 0,
       "change_pct": 0,
-      "volume": 427699,
+      "volume": 427809,
       "volume_unit": "lot",
-      "amount": 49450579.085,
+      "amount": 49463262,
       "amount_currency": "CNY"
     },
     {
@@ -423,9 +409,9 @@
       "previous_close": 1.153,
       "change": -0.004,
       "change_pct": -0.35,
-      "volume": 319547,
+      "volume": 319655,
       "volume_unit": "lot",
-      "amount": 36760425,
+      "amount": 36772834,
       "amount_currency": "CNY"
     },
     {
@@ -437,9 +423,9 @@
       "previous_close": 1.149,
       "change": -0.021,
       "change_pct": -1.83,
-      "volume": 536418,
+      "volume": 536877,
       "volume_unit": "lot",
-      "amount": 60755935.2,
+      "amount": 60807710,
       "amount_currency": "CNY"
     },
     {
@@ -451,9 +437,9 @@
       "previous_close": 1.128,
       "change": -0.022,
       "change_pct": -1.95,
-      "volume": 573416,
+      "volume": 573425,
       "volume_unit": "lot",
-      "amount": 63780353.2,
+      "amount": 63781348,
       "amount_currency": "CNY"
     },
     {
@@ -465,9 +451,9 @@
       "previous_close": 1.106,
       "change": -0.001,
       "change_pct": -0.09,
-      "volume": 283308,
+      "volume": 283451,
       "volume_unit": "lot",
-      "amount": 31343280.8,
+      "amount": 31359082,
       "amount_currency": "CNY"
     },
     {
@@ -481,7 +467,7 @@
       "change_pct": 0.27,
       "volume": 241513,
       "volume_unit": "lot",
-      "amount": 26715934.9,
+      "amount": 26715934,
       "amount_currency": "CNY"
     },
     {
@@ -493,9 +479,9 @@
       "previous_close": 1.108,
       "change": -0.018,
       "change_pct": -1.62,
-      "volume": 394816,
+      "volume": 394917,
       "volume_unit": "lot",
-      "amount": 43327285.8,
+      "amount": 43338294,
       "amount_currency": "CNY"
     },
     {
@@ -507,9 +493,9 @@
       "previous_close": 1.09,
       "change": 0.022,
       "change_pct": 2.02,
-      "volume": 488454,
+      "volume": 488754,
       "volume_unit": "lot",
-      "amount": 53732216.888,
+      "amount": 53765576,
       "amount_currency": "CNY"
     },
     {
@@ -521,9 +507,9 @@
       "previous_close": 1.112,
       "change": 0.002,
       "change_pct": 0.18,
-      "volume": 328445,
+      "volume": 328565,
       "volume_unit": "lot",
-      "amount": 36567660.4,
+      "amount": 36581028,
       "amount_currency": "CNY"
     },
     {
@@ -535,9 +521,9 @@
       "previous_close": 1.114,
       "change": 0.001,
       "change_pct": 0.09,
-      "volume": 431780,
+      "volume": 432125,
       "volume_unit": "lot",
-      "amount": 48066876.3,
+      "amount": 48105343,
       "amount_currency": "CNY"
     },
     {
@@ -549,9 +535,9 @@
       "previous_close": 1.115,
       "change": -0.005,
       "change_pct": -0.45,
-      "volume": 293843,
+      "volume": 293983,
       "volume_unit": "lot",
-      "amount": 32670755.9,
+      "amount": 32686295,
       "amount_currency": "CNY"
     },
     {
@@ -563,9 +549,9 @@
       "previous_close": 1.11,
       "change": 0.008,
       "change_pct": 0.72,
-      "volume": 537174,
+      "volume": 538218,
       "volume_unit": "lot",
-      "amount": 59546039.5,
+      "amount": 59662758,
       "amount_currency": "CNY"
     },
     {
@@ -579,7 +565,7 @@
       "change_pct": -0.98,
       "volume": 503828,
       "volume_unit": "lot",
-      "amount": 55967316.2,
+      "amount": 55967316,
       "amount_currency": "CNY"
     },
     {
@@ -591,9 +577,9 @@
       "previous_close": 1.107,
       "change": 0.001,
       "change_pct": 0.09,
-      "volume": 355239,
+      "volume": 355318,
       "volume_unit": "lot",
-      "amount": 39336458.814,
+      "amount": 39345212,
       "amount_currency": "CNY"
     },
     {
@@ -605,9 +591,9 @@
       "previous_close": 1.108,
       "change": -0.018,
       "change_pct": -1.62,
-      "volume": 582237,
+      "volume": 582637,
       "volume_unit": "lot",
-      "amount": 63725161.415,
+      "amount": 63768761,
       "amount_currency": "CNY"
     },
     {
@@ -619,9 +605,9 @@
       "previous_close": 1.09,
       "change": -0.013,
       "change_pct": -1.19,
-      "volume": 403093,
+      "volume": 403143,
       "volume_unit": "lot",
-      "amount": 43673091.968,
+      "amount": 43678476,
       "amount_currency": "CNY"
     },
     {
@@ -633,9 +619,9 @@
       "previous_close": 1.077,
       "change": -0.008,
       "change_pct": -0.74,
-      "volume": 405026,
+      "volume": 405478,
       "volume_unit": "lot",
-      "amount": 43598713.8,
+      "amount": 43647032,
       "amount_currency": "CNY"
     },
     {
@@ -647,9 +633,9 @@
       "previous_close": 1.069,
       "change": 0.019,
       "change_pct": 1.78,
-      "volume": 853175,
+      "volume": 853375,
       "volume_unit": "lot",
-      "amount": 91162523.448,
+      "amount": 91184283,
       "amount_currency": "CNY"
     },
     {
@@ -661,9 +647,9 @@
       "previous_close": 1.088,
       "change": 0.014,
       "change_pct": 1.29,
-      "volume": 579069,
+      "volume": 579177,
       "volume_unit": "lot",
-      "amount": 63254064.4,
+      "amount": 63265966,
       "amount_currency": "CNY"
     },
     {
@@ -677,7 +663,7 @@
       "change_pct": -2.09,
       "volume": 417317,
       "volume_unit": "lot",
-      "amount": 45343576.3,
+      "amount": 45343576,
       "amount_currency": "CNY"
     },
     {
@@ -691,7 +677,7 @@
       "change_pct": -1.02,
       "volume": 448761,
       "volume_unit": "lot",
-      "amount": 48146645.6,
+      "amount": 48146645,
       "amount_currency": "CNY"
     },
     {
@@ -703,9 +689,9 @@
       "previous_close": 1.068,
       "change": -0.015,
       "change_pct": -1.4,
-      "volume": 598134,
+      "volume": 598251,
       "volume_unit": "lot",
-      "amount": 63316461.581,
+      "amount": 63328781,
       "amount_currency": "CNY"
     },
     {
@@ -717,9 +703,9 @@
       "previous_close": 1.053,
       "change": -0.012,
       "change_pct": -1.14,
-      "volume": 522536,
+      "volume": 522816,
       "volume_unit": "lot",
-      "amount": 54796614.9,
+      "amount": 54825762,
       "amount_currency": "CNY"
     },
     {
@@ -731,9 +717,9 @@
       "previous_close": 1.041,
       "change": 0.05,
       "change_pct": 4.8,
-      "volume": 1047014,
+      "volume": 1047189,
       "volume_unit": "lot",
-      "amount": 113073464.962,
+      "amount": 113092557,
       "amount_currency": "CNY"
     },
     {
@@ -745,9 +731,9 @@
       "previous_close": 1.091,
       "change": 0.012,
       "change_pct": 1.1,
-      "volume": 661237,
+      "volume": 661557,
       "volume_unit": "lot",
-      "amount": 72508837.2,
+      "amount": 72544133,
       "amount_currency": "CNY"
     },
     {
@@ -759,9 +745,9 @@
       "previous_close": 1.103,
       "change": 0.002,
       "change_pct": 0.18,
-      "volume": 555920,
+      "volume": 556221,
       "volume_unit": "lot",
-      "amount": 61174621.1,
+      "amount": 61207881,
       "amount_currency": "CNY"
     },
     {
@@ -787,9 +773,9 @@
       "previous_close": 1.107,
       "change": -0.012,
       "change_pct": -1.08,
-      "volume": 283944,
+      "volume": 284072,
       "volume_unit": "lot",
-      "amount": 31114093.8,
+      "amount": 31128109,
       "amount_currency": "CNY"
     },
     {
@@ -803,7 +789,7 @@
       "change_pct": -0.46,
       "volume": 432631,
       "volume_unit": "lot",
-      "amount": 47245561.1,
+      "amount": 47245561,
       "amount_currency": "CNY"
     },
     {
@@ -815,9 +801,9 @@
       "previous_close": 1.09,
       "change": -0.002,
       "change_pct": -0.18,
-      "volume": 2168812,
+      "volume": 2168842,
       "volume_unit": "lot",
-      "amount": 235772519.3,
+      "amount": 235775783,
       "amount_currency": "CNY"
     },
     {
@@ -829,9 +815,9 @@
       "previous_close": 1.088,
       "change": -0.009,
       "change_pct": -0.83,
-      "volume": 348907,
+      "volume": 349002,
       "volume_unit": "lot",
-      "amount": 37624692.9,
+      "amount": 37634943,
       "amount_currency": "CNY"
     },
     {
@@ -843,9 +829,9 @@
       "previous_close": 1.079,
       "change": -0.013,
       "change_pct": -1.2,
-      "volume": 365427,
+      "volume": 365432,
       "volume_unit": "lot",
-      "amount": 39130392.4,
+      "amount": 39130925,
       "amount_currency": "CNY"
     },
     {
@@ -871,9 +857,9 @@
       "previous_close": 1.062,
       "change": 0.005,
       "change_pct": 0.47,
-      "volume": 505735,
+      "volume": 505756,
       "volume_unit": "lot",
-      "amount": 53789995.594,
+      "amount": 53792236,
       "amount_currency": "CNY"
     },
     {
@@ -885,9 +871,9 @@
       "previous_close": 1.067,
       "change": 0.001,
       "change_pct": 0.09,
-      "volume": 347508,
+      "volume": 347510,
       "volume_unit": "lot",
-      "amount": 37013609.085,
+      "amount": 37013822,
       "amount_currency": "CNY"
     },
     {
@@ -901,7 +887,7 @@
       "change_pct": -0.19,
       "volume": 318812,
       "volume_unit": "lot",
-      "amount": 33914699.05,
+      "amount": 33914699,
       "amount_currency": "CNY"
     },
     {
@@ -913,9 +899,9 @@
       "previous_close": 1.066,
       "change": 0.004,
       "change_pct": 0.38,
-      "volume": 451638,
+      "volume": 452318,
       "volume_unit": "lot",
-      "amount": 48203168.316,
+      "amount": 48275928,
       "amount_currency": "CNY"
     },
     {
@@ -929,7 +915,7 @@
       "change_pct": 0,
       "volume": 775141,
       "volume_unit": "lot",
-      "amount": 82305144.1,
+      "amount": 82305144,
       "amount_currency": "CNY"
     },
     {
@@ -941,9 +927,9 @@
       "previous_close": 1.07,
       "change": 0,
       "change_pct": 0,
-      "volume": 283893,
+      "volume": 284033,
       "volume_unit": "lot",
-      "amount": 30303533.6,
+      "amount": 30318513,
       "amount_currency": "CNY"
     },
     {
@@ -957,7 +943,7 @@
       "change_pct": -1.4,
       "volume": 395140,
       "volume_unit": "lot",
-      "amount": 42019053.882,
+      "amount": 42019053,
       "amount_currency": "CNY"
     },
     {
@@ -969,9 +955,9 @@
       "previous_close": 1.055,
       "change": -0.016,
       "change_pct": -1.52,
-      "volume": 344677,
+      "volume": 344792,
       "volume_unit": "lot",
-      "amount": 36021740.7,
+      "amount": 36033689,
       "amount_currency": "CNY"
     },
     {
@@ -983,9 +969,9 @@
       "previous_close": 1.039,
       "change": -0.012,
       "change_pct": -1.15,
-      "volume": 369224,
+      "volume": 369264,
       "volume_unit": "lot",
-      "amount": 38139790.4,
+      "amount": 38143898,
       "amount_currency": "CNY"
     },
     {
@@ -997,9 +983,9 @@
       "previous_close": 1.027,
       "change": 0.066,
       "change_pct": 6.43,
-      "volume": 1010453,
+      "volume": 1010645,
       "volume_unit": "lot",
-      "amount": 107792138.1,
+      "amount": 107813123,
       "amount_currency": "CNY"
     },
     {
@@ -1011,9 +997,9 @@
       "previous_close": 1.093,
       "change": -0.001,
       "change_pct": -0.09,
-      "volume": 754927,
+      "volume": 755302,
       "volume_unit": "lot",
-      "amount": 82078042.828,
+      "amount": 82118992,
       "amount_currency": "CNY"
     },
     {
@@ -1025,9 +1011,9 @@
       "previous_close": 1.092,
       "change": -0.017,
       "change_pct": -1.56,
-      "volume": 462650,
+      "volume": 463104,
       "volume_unit": "lot",
-      "amount": 49800817.6,
+      "amount": 49849622,
       "amount_currency": "CNY"
     },
     {
@@ -1039,9 +1025,9 @@
       "previous_close": 1.075,
       "change": -0.008,
       "change_pct": -0.74,
-      "volume": 511653,
+      "volume": 514013,
       "volume_unit": "lot",
-      "amount": 54627201,
+      "amount": 54879013,
       "amount_currency": "CNY"
     },
     {
@@ -1053,9 +1039,9 @@
       "previous_close": 1.067,
       "change": -0.003,
       "change_pct": -0.28,
-      "volume": 683894,
+      "volume": 684043,
       "volume_unit": "lot",
-      "amount": 72748674.6,
+      "amount": 72764528,
       "amount_currency": "CNY"
     },
     {
@@ -1067,9 +1053,9 @@
       "previous_close": 1.064,
       "change": -0.014,
       "change_pct": -1.32,
-      "volume": 525804,
+      "volume": 525820,
       "volume_unit": "lot",
-      "amount": 55450133,
+      "amount": 55451813,
       "amount_currency": "CNY"
     },
     {
@@ -1083,7 +1069,7 @@
       "change_pct": 0,
       "volume": 379296,
       "volume_unit": "lot",
-      "amount": 39687237.12,
+      "amount": 39687237,
       "amount_currency": "CNY"
     },
     {
@@ -1095,9 +1081,9 @@
       "previous_close": 1.05,
       "change": 0.008,
       "change_pct": 0.76,
-      "volume": 327065,
+      "volume": 327095,
       "volume_unit": "lot",
-      "amount": 34512693.7,
+      "amount": 34515867,
       "amount_currency": "CNY"
     },
     {
@@ -1109,9 +1095,9 @@
       "previous_close": 1.058,
       "change": -0.005,
       "change_pct": -0.47,
-      "volume": 323911,
+      "volume": 324017,
       "volume_unit": "lot",
-      "amount": 34091742.896,
+      "amount": 34102904,
       "amount_currency": "CNY"
     },
     {
@@ -1123,9 +1109,9 @@
       "previous_close": 1.053,
       "change": 0.008,
       "change_pct": 0.76,
-      "volume": 302294,
+      "volume": 302298,
       "volume_unit": "lot",
-      "amount": 32113584.1,
+      "amount": 32114008,
       "amount_currency": "CNY"
     },
     {
@@ -1137,9 +1123,9 @@
       "previous_close": 1.061,
       "change": -0.011,
       "change_pct": -1.04,
-      "volume": 435530,
+      "volume": 435540,
       "volume_unit": "lot",
-      "amount": 45637946.5,
+      "amount": 45638996,
       "amount_currency": "CNY"
     },
     {
@@ -1153,7 +1139,7 @@
       "change_pct": 0.29,
       "volume": 289595,
       "volume_unit": "lot",
-      "amount": 30552897.1,
+      "amount": 30552897,
       "amount_currency": "CNY"
     },
     {
@@ -1165,9 +1151,9 @@
       "previous_close": 1.053,
       "change": -0.003,
       "change_pct": -0.28,
-      "volume": 284572,
+      "volume": 284945,
       "volume_unit": "lot",
-      "amount": 29842343.9,
+      "amount": 29881508,
       "amount_currency": "CNY"
     },
     {
@@ -1181,7 +1167,7 @@
       "change_pct": -0.48,
       "volume": 244983,
       "volume_unit": "lot",
-      "amount": 25593744.8,
+      "amount": 25593744,
       "amount_currency": "CNY"
     },
     {
@@ -1193,9 +1179,9 @@
       "previous_close": 1.045,
       "change": -0.003,
       "change_pct": -0.29,
-      "volume": 248921,
+      "volume": 248941,
       "volume_unit": "lot",
-      "amount": 25968373.8,
+      "amount": 25970457,
       "amount_currency": "CNY"
     },
     {
@@ -1209,7 +1195,7 @@
       "change_pct": 0,
       "volume": 258058,
       "volume_unit": "lot",
-      "amount": 26863648.1,
+      "amount": 26863648,
       "amount_currency": "CNY"
     },
     {
@@ -1221,9 +1207,9 @@
       "previous_close": 1.042,
       "change": 0.006,
       "change_pct": 0.58,
-      "volume": 242562,
+      "volume": 242642,
       "volume_unit": "lot",
-      "amount": 25386860,
+      "amount": 25395244,
       "amount_currency": "CNY"
     },
     {
@@ -1235,9 +1221,9 @@
       "previous_close": 1.048,
       "change": -0.005,
       "change_pct": -0.48,
-      "volume": 182116,
+      "volume": 182346,
       "volume_unit": "lot",
-      "amount": 19015971.989,
+      "amount": 19039960,
       "amount_currency": "CNY"
     },
     {
@@ -1249,9 +1235,9 @@
       "previous_close": 1.043,
       "change": -0.004,
       "change_pct": -0.38,
-      "volume": 278875,
+      "volume": 278886,
       "volume_unit": "lot",
-      "amount": 29042224.3,
+      "amount": 29043367,
       "amount_currency": "CNY"
     },
     {
@@ -1265,7 +1251,21 @@
       "change_pct": 0.1,
       "volume": 229135,
       "volume_unit": "lot",
-      "amount": 23784456.1,
+      "amount": 23784456,
+      "amount_currency": "CNY"
+    },
+    {
+      "date": "2026-12-25",
+      "open": 1.039,
+      "close": 1.043,
+      "high": 1.054,
+      "low": 1.037,
+      "previous_close": 1.04,
+      "change": 0.003,
+      "change_pct": 0.29,
+      "volume": 326713,
+      "volume_unit": "lot",
+      "amount": 34186639.015,
       "amount_currency": "CNY"
     }
   ]
